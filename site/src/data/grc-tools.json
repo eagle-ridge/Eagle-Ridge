@@ -8,7 +8,7 @@
     "frameworks": ["SOC 2", "ISO 27001", "HIPAA", "GDPR", "CMMC"],
     "market": "Mid-market",
     "website": "https://www.vanta.com/",
-    "lastReviewed": "2026-10-05",
+    "lastReviewed": "2026-12-07",
     "published": true
   },
   {
@@ -32,7 +32,7 @@
     "frameworks": ["SOC 2", "ISO 27001", "HIPAA", "FedRAMP", "CMMC"],
     "market": "SMB",
     "website": "https://secureframe.com/",
-    "lastReviewed": "2026-10-05",
+    "lastReviewed": "2026-12-07",
     "published": true
   },
   {
@@ -44,7 +44,7 @@
     "frameworks": ["SOC 2", "ISO 27001", "HIPAA", "PCI DSS"],
     "market": "Mid-market",
     "website": "https://sprinto.com/",
-    "lastReviewed": "2026-10-05",
+    "lastReviewed": "2026-12-07",
     "published": true
   },
   {
@@ -56,7 +56,7 @@
     "frameworks": ["SOC 2", "ISO 27001", "HIPAA", "PCI DSS", "CMMC"],
     "market": "SMB",
     "website": "https://thoropass.com/",
-    "lastReviewed": "2026-09-28",
+    "lastReviewed": "2026-12-07",
     "published": true
   },
   {
@@ -68,7 +68,7 @@
     "frameworks": ["SOC 2", "ISO 27001", "FedRAMP"],
     "market": "Enterprise",
     "website": "https://www.anecdotes.ai/",
-    "lastReviewed": "2026-10-05",
+    "lastReviewed": "2026-12-07",
     "published": true
   },
   {
@@ -92,7 +92,7 @@
     "frameworks": ["SOC 2", "ISO 27001", "HIPAA", "CMMC", "GDPR"],
     "market": "SMB",
     "website": "https://www.trustcloud.ai/",
-    "lastReviewed": "2026-10-05",
+    "lastReviewed": "2026-12-07",
     "published": true
   },
   {
@@ -140,7 +140,7 @@
     "frameworks": ["Vendor risk"],
     "market": "Enterprise",
     "website": "https://www.archerirm.com/",
-    "lastReviewed": "2026-10-05",
+    "lastReviewed": "2026-12-07",
     "published": true
   },
   {
@@ -248,7 +248,7 @@
     "frameworks": ["NIST 800-171", "CMMC", "ISO 27001"],
     "market": "SMB",
     "website": "https://complianceforge.com/",
-    "lastReviewed": "2026-10-05",
+    "lastReviewed": "2026-12-07",
     "published": true
   },
   {
@@ -584,7 +584,7 @@
     "frameworks": ["CMMC", "FedRAMP", "NIST 800-171"],
     "market": "Enterprise",
     "website": "https://www.paramify.com/",
-    "lastReviewed": "2026-09-28",
+    "lastReviewed": "2026-12-07",
     "published": true
   },
   {
@@ -644,7 +644,7 @@
     "frameworks": ["SOC 2", "ISO 27001", "HIPAA", "PCI DSS", "CMMC", "GDPR"],
     "market": "Mid-market",
     "website": "https://scytale.ai/",
-    "lastReviewed": "2026-09-28",
+    "lastReviewed": "2026-12-07",
     "published": true
   }
 ]
